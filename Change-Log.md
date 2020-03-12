@@ -15,9 +15,9 @@
 1.1.0
 
 * Added a way to automatically align your fleet to precisely warp to the "Lay in course" destination:
-* 	Press W to toggle burn level throttling while autopilot is active
-* 	This will reduce your velocity to the amount needed to warp to your destination
-* 	Added settings for changing the hotkey and setting whether or not burn level is throttled by default
+ 	* Press W to toggle burn level throttling while autopilot is active
+ 	* This will reduce your velocity to the amount needed to warp to your destination
+ 	* Added settings for changing the hotkey and setting whether or not burn level is throttled by default
 * Added a setting for disabling the mod through the options file: "removeAllDataAndFeatures"
 * Fixed limiting mission time limits prior to reading settings, which could lead to incorrect mission time limit changes
 * Fixed an incompatibility with old versions of Vayra's Sector that lead to a crash upon loading
