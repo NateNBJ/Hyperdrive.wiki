@@ -1,3 +1,10 @@
+1.1.3
+
+* Fixed the player fleet sometimes coming to a stop shortly after hyperwarp
+* Removed the reference to current burn level from the tooltip, as it was sometimes incorrect. This functionality will be restored once the next version of Starsector is released
+* Removed unnecessary saving and loading of certain things, which may have caused issues in rare cases
+
+
 1.1.2
 
 * Fixed throttling messages sometimes being shown several times in a row
