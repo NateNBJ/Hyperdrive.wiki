@@ -1,3 +1,9 @@
+2.0.0
+
+* Fixed a crash that would occur after saving when devMode was set to true in settings.json (but not when devMode was activated via console for some reason)
+* Increased the duration that fleets can't engage after hyperwarp from 2.5 seconds to 3.0
+
+
 1.1.3
 
 * Fixed the player fleet sometimes coming to a stop shortly after hyperwarp
