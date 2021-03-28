@@ -1,3 +1,9 @@
+Unreleased Changes:
+
+* Updated compatibility to Starsector version 0.95a
+* Added "npcFleetsCanInterceptPlayerIfUnawareOfIdentity" setting. Defaults to true
+
+
 2.0.0
 
 * Fixed a crash that would occur after saving when devMode was set to true in settings.json (but not when devMode was activated via console for some reason)
