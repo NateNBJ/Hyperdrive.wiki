@@ -1,4 +1,4 @@
-Unreleased Changes:
+2.1.0
 
 * Updated compatibility to Starsector version 0.95a
 * Added "npcFleetsCanInterceptPlayerIfUnawareOfIdentity" setting. Defaults to true
