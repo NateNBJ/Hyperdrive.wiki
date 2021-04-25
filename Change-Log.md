@@ -1,3 +1,10 @@
+2.1.1
+
+* Fixed mission duration reduction not applying to new travel related missions (dead drop, disruption, extraction, bombardment)
+	* Missions that require stealth or searching are unaffected, because I'm not a monster
+* Changed: Fleets may only bypass the drive field interference limitation of hyperwarping if they both have their transponders on
+* Changed: Minimum burn level to jump now scales with "LightYearsJumpedPerBurnLevel" setting in order to maintain a consistent minimum jump distance
+
 2.1.0
 
 * Updated compatibility to Starsector version 0.95a
