@@ -1,8 +1,7 @@
 2.1.1
 
-* Fixed mission duration reduction not applying to new travel related missions (dead drop, disruption, extraction, bombardment)
-	* Missions that require stealth or searching are unaffected, because I'm not a monster
-* Changed: Fleets may only bypass the drive field interference limitation of hyperwarping if they both have their transponders on
+* Fixed hyperwarp being usable in the vicinity of allied fleets even when the faction of the allied fleet was not known
+* Changed: mission duration reductions now apply to dead drop missions
 * Changed: Minimum burn level to jump now scales with "LightYearsJumpedPerBurnLevel" setting in order to maintain a consistent minimum jump distance
 
 2.1.0
