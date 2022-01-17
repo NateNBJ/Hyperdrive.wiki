@@ -1,3 +1,25 @@
+UNRELEASED CHANGES:
+
+* Added new settings controlling when the player unlocks Hyperwarp:
+	* unlockedByDefault
+	* unlockedWhenTechCacheIsFound
+* Added new settings that control which factions may use Hyperwarp:
+	* availableToRemnants
+	* availableToPirates
+	* availableToIndependents
+	* availableToPlayerFaction - Only if the player has unlocked the ability
+	* availableToNpcFactions - Includes any other faction you can view in the intel tab
+	* availableToOther - All other factions, including secret ones added by mods. Setting to true may cause compatibility issues
+	* These settings take effect when fleets spawn, so changes may take time to take effect, and behavior may be inconsistent for fleets that change factions (e.g. scavengers)
+* Added a new setting (throttleOnlyWhenAbilityIsUsable) that prevents your fleet from slowing down unnecessarily when Hyperwarp is unavailable. Off by default
+* Changed: Settings are now re-loaded each time a save is loaded.
+* Changed the default configuration quite a bit:
+	* Hyperwarp is no longer available at the start of a new game. It must be unlocked by completing the Technology Cache quest
+	* NPC fleets can no longer use Hyperwarp, except for remnants
+	* Time limits for travel-intensive missions are no longer reduced by 50%
+	* Fleet interference range increased by 30%
+	* 
+
 2.1.1
 
 * Fixed hyperwarp being usable in the vicinity of allied fleets even when the faction of the allied fleet was not known
