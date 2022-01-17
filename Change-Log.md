@@ -18,7 +18,6 @@ UNRELEASED CHANGES:
 	* NPC fleets can no longer use Hyperwarp, except for remnants
 	* Time limits for travel-intensive missions are no longer reduced by 50%
 	* Fleet interference range increased by 30%
-	* 
 
 2.1.1
 
