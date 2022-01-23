@@ -2,7 +2,7 @@
 
 * Added new settings controlling when the player unlocks Hyperwarp:
 	* unlockedByDefault
-	* unlockedWhenTechCacheIsFound
+	* unlockedByDestroyingRemnantCapital
 * Added new settings that control which factions may use Hyperwarp:
 	* availableToRemnants
 	* availableToPirates
@@ -14,7 +14,7 @@
 * Added a new setting (throttleOnlyWhenAbilityIsUsable) that prevents your fleet from slowing down unnecessarily when Hyperwarp is unavailable. Off by default
 * Changed: Settings are now re-loaded each time a save is loaded.
 * Changed the default configuration quite a bit:
-	* Hyperwarp is no longer available at the start of a new game. It must be unlocked by completing the Technology Cache quest
+	* Hyperwarp is no longer available at the start of a new game. It must be unlocked by destroying at least one Remnant capital
 	* NPC fleets can no longer use Hyperwarp, except for remnants
 	* Time limits for travel-intensive missions are no longer reduced by 50%
 	* Fleet interference range increased by 30%
