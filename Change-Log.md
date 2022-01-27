@@ -18,6 +18,7 @@
 	* Hyperwarp is no longer available at the start of a new game. It must be unlocked by destroying at least one Remnant capital
 	* NPC fleets can no longer use Hyperwarp, except for remnants
 	* Time limits for travel-intensive missions are no longer reduced by 50%
+	* Twice as much fuel and CR is consumed upon use
 	* Fleet interference range increased by 25%
 
 2.1.1
