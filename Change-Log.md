@@ -12,6 +12,7 @@
 	* availableToOther - All other factions, including secret ones added by mods. Setting to true may cause compatibility issues
 	* These settings take effect when fleets spawn, so changes may take time to take effect, and behavior may be inconsistent for fleets that change factions (e.g. scavengers)
 * Added a new setting (throttleOnlyWhenAbilityIsUsable) that prevents your fleet from slowing down unnecessarily when Hyperwarp is unavailable. Off by default
+* Fixed the estimated supplies consumed per use being somewhat inaccurate
 * Changed: Settings are now re-loaded each time a save is loaded.
 * Changed the default configuration quite a bit:
 	* Hyperwarp is no longer available at the start of a new game. It must be unlocked by destroying at least one Remnant capital
