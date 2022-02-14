@@ -10,10 +10,10 @@
 	* availableToPlayerFaction - Only if the player has unlocked the ability
 	* availableToNpcFactions - Includes any other faction you can view in the intel tab
 	* availableToOther - All other factions, including secret ones added by mods. Setting to true may cause compatibility issues
-	* These settings take effect when fleets spawn, so changes may take time to take effect, and behavior may be inconsistent for fleets that change factions (e.g. scavengers)
+	* These settings take effect when fleets spawn, so changes may take time to take effect
 * Added a new setting (throttleOnlyWhenAbilityIsUsable) that prevents your fleet from slowing down unnecessarily when Hyperwarp is unavailable. Off by default
 * Fixed the estimated supplies consumed per use being somewhat inaccurate
-* Changed: Settings are now re-loaded each time a save is loaded.
+* Changed: Settings are now re-loaded each time a save is loaded
 * Changed the default configuration quite a bit:
 	* Hyperwarp is no longer available at the start of a new game. It must be unlocked by destroying at least one Remnant capital
 	* NPC fleets can no longer use Hyperwarp, except for remnants
@@ -33,7 +33,7 @@
 * Added "npcFleetsCanInterceptPlayerIfUnawareOfIdentity" setting. Defaults to true
 
 
-2.0.0
+2.0.0 (NOT SAVE COMPATIBLE WITH PREVIOUS VERSIONS)
 
 * Fixed a crash that would occur after saving when devMode was set to true in settings.json (but not when devMode was activated via console for some reason)
 * Increased the duration that fleets can't engage after hyperwarp from 2.5 seconds to 3.0
