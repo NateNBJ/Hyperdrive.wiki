@@ -1,4 +1,4 @@
-2.2.0 - UNRELEASED
+2.2.0
 
 * Added new settings controlling when the player unlocks Hyperwarp:
 	* unlockedByDefault
