@@ -1,3 +1,9 @@
+2.2.1 (UNRELEASED)
+
+* Fixed sometimes displaying a hint message at inappropriate times
+* Added "minBurnLevelToJump" setting
+
+
 2.2.0
 
 * Added new settings controlling when the player unlocks Hyperwarp:
