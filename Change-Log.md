@@ -1,4 +1,4 @@
-2.2.1 (UNRELEASED)
+2.2.1
 
 * Fixed an incompatibility with Vayra's Sector's "bountyDuration" setting, which resulted in 1 day long bounties
 * Fixed sometimes displaying a hint message at inappropriate times
